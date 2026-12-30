@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phonics Night Market</title>
+<meta name="claude:search" content="A two-team phonics review game for young English learners, a Taiwanese night market game in a bright classroom. A teacher types the words, teams read or spell them, and pick lanterns that add, remove, steal or swap points. Includes sound effects, a timer, adjustable rules and a how to play guide, a spoken final score, and export and load of the setup.">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#d6edf8;--panel:#ffffff;--line:#b7cfe0;--paper:#fffdf5;--ink:#231c3d;--gold:#ffc83d;--red:#ef4438;--a:#08765f;--b:#c2255c;--disp:'Lilita One','Arial Rounded MT Bold',system-ui,sans-serif;--body:'Andika','Noto Sans TC',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--ink);font:17px/1.45 var(--body);padding:0 16px 40px}
+h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0;text-wrap:balance}
+button{font:400 1.1rem var(--disp);border:0;border-radius:14px;padding:12px 20px;cursor:pointer;background:var(--gold);color:var(--ink);box-shadow:0 5px 0 #0006}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 #0006}button.ghost{background:var(--panel);color:var(--ink);border:2px solid var(--line)}
+:focus-visible{outline:3px solid #1f5f8b;outline-offset:3px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg id="room" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<rect y="740" width="1440" height="160" fill="#d9a86c"/><rect y="730" width="1440" height="16" fill="#a9754a"/>
+<path d="M0 800H1440M0 855H1440M240 746V800M720 746V800M1200 746V800M480 800V855M960 800V855M240 855V900M720 855V900" stroke="#bd8b53" stroke-width="3"/>
+<g stroke="#fff" stroke-width="12"><rect x="30" y="210" width="190" height="230" rx="6" fill="#9ed6f5"/><path d="M125 210V440M30 325H220"/></g>
+<circle cx="72" cy="260" r="24" fill="#ffc83d"/><ellipse cx="170" cy="380" rx="38" ry="16" fill="#fff"/>
+<circle cx="1325" cy="260" r="58" fill="#fff" stroke="#4c8fd6" stroke-width="10"/><path d="M1325 260V222M1325 260L1352 274" stroke="#231c3d" stroke-width="6" stroke-linecap="round"/>
+<rect x="1210" y="420" width="220" height="312" fill="#b98552"/><rect x="1220" y="430" width="200" height="90" fill="#8d5f38"/><rect x="1220" y="530" width="200" height="90" fill="#8d5f38"/><rect x="1220" y="630" width="200" height="92" fill="#8d5f38"/><rect x="1228" y="450" width="22" height="70" rx="3" fill="#ef4438"/><rect x="1254" y="438" width="22" height="82" rx="3" fill="#4c8fd6"/><rect x="1280" y="456" width="22" height="64" rx="3" fill="#ffc83d"/><rect x="1306" y="442" width="22" height="78" rx="3" fill="#2bb39a"/><rect x="1332" y="448" width="22" height="72" rx="3" fill="#8e6cc4"/><rect x="1358" y="436" width="22" height="84" rx="3" fill="#ef8a38"/><rect x="1384" y="454" width="22" height="66" rx="3" fill="#4c8fd6"/><rect x="1228" y="550" width="22" height="70" rx="3" fill="#ef4438"/><rect x="1254" y="538" width="22" height="82" rx="3" fill="#4c8fd6"/><rect x="1280" y="556" width="22" height="64" rx="3" fill="#ffc83d"/><rect x="1306" y="542" width="22" height="78" rx="3" fill="#2bb39a"/><rect x="1332" y="548" width="22" height="72" rx="3" fill="#8e6cc4"/><rect x="1358" y="536" width="22" height="84" rx="3" fill="#ef8a38"/><rect x="1384" y="554" width="22" height="66" rx="3" fill="#4c8fd6"/>
+<g font-family="sans-serif" font-size="46" font-weight="bold" text-anchor="middle" fill="#fff"><rect x="40" y="660" width="76" height="76" rx="10" fill="#ef4438"/><text x="78" y="715">A</text><rect x="122" y="660" width="76" height="76" rx="10" fill="#4c8fd6"/><text x="160" y="715">B</text><rect x="81" y="582" width="76" height="76" rx="10" fill="#2bb39a"/><text x="119" y="637">C</text></g><path d="M14 190q40 110 0 262h34q34-130-6-262zM236 190q-40 110 0 262h-34q-34-130 6-262z" fill="#ff8f70"/><rect x="8" y="182" width="234" height="14" rx="7" fill="#a9754a"/><path d="M150 0V40" stroke="#7a6a55" stroke-width="3"/><ellipse cx="150" cy="78" rx="36" ry="34" fill="#e5322d"/><ellipse cx="150" cy="78" rx="17" ry="34" fill="none" stroke="#ffd98a" stroke-width="2"/><path d="M132 42h36v10h-36zM132 106h36v10h-36z" fill="#ffc83d"/><path d="M150 116v30" stroke="#e5322d" stroke-width="7"/><path d="M1290 0V50" stroke="#7a6a55" stroke-width="3"/><ellipse cx="1290" cy="88" rx="36" ry="34" fill="#e5322d"/><ellipse cx="1290" cy="88" rx="17" ry="34" fill="none" stroke="#ffd98a" stroke-width="2"/><path d="M1272 52h36v10h-36zM1272 116h36v10h-36z" fill="#ffc83d"/><path d="M1290 126v30" stroke="#e5322d" stroke-width="7"/><g fill="#3fa85f"><ellipse cx="270" cy="660" rx="18" ry="48" transform="rotate(-30 270 660)"/><ellipse cx="300" cy="645" rx="19" ry="58"/><ellipse cx="330" cy="660" rx="18" ry="48" transform="rotate(30 330 660)"/></g><path d="M262 690h76l-12 50h-52z" fill="#d9713f"/><circle cx="1270" cy="370" r="36" fill="#57b8ff"/><path d="M1246 352q22-14 30 4t-14 20q-4 18-16-2zM1288 372q18-4 10 18t-14 0z" fill="#3fbf5f"/><path d="M1270 406v10M1248 418h44" stroke="#7a5200" stroke-width="7" stroke-linecap="round"/></svg>
+<style>
+header{max-width:940px;margin:0 auto;text-align:center;padding:14px 0 6px}
+.flags{display:flex;justify-content:center;border-top:3px solid #7a6a55;margin-bottom:8px;overflow:hidden}
+.flags i{flex:1;max-width:56px;height:30px;background:var(--red);clip-path:polygon(0 0,100% 0,50% 100%)}
+.flags i:nth-child(4n+2){background:var(--gold)}.flags i:nth-child(4n+3){background:#2bb39a}.flags i:nth-child(4n){background:#4c8fd6}
+#room{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+body:has(#game:not([hidden])) header{padding-top:4px}body:has(#game:not([hidden])) header>div:not(.flags){display:none}body:has(#game:not([hidden])) h1{font-size:1.8rem}body:has(#game:not([hidden])) .flags{zoom:.5}
+h1{font-size:clamp(2rem,6vw,3.4rem);color:#c92a2a;text-shadow:0 3px 0 #fff}
+</style>
+<header>
+<div class="flags" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h1>Phonics Night Market</h1><div>Read it, win a lantern! 自然發音夜市</div>
+<button type="button" class="ghost" id="howBtn" style="margin-top:8px">📖 How to play</button>
+</header>
+
+<style>
+#setup{max-width:940px;margin:12px auto;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.box{background:var(--panel);border-radius:18px;padding:18px;display:grid;gap:12px;align-content:start}
+.box h2{font-size:1.5rem;color:#1f5f8b}
+input[type=text],textarea,select,input[type=number]{width:100%;font:inherit;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px 10px}
+textarea{min-height:190px;resize:vertical;font-size:1.15rem}
+label{display:grid;gap:4px;min-width:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{font-size:.95rem;padding:7px 12px}
+.check{display:flex;gap:8px;align-items:center}.check input{width:20px;height:20px;flex:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px}
+small{opacity:.8}#start{grid-column:1/-1;font-size:2rem;background:var(--red);color:#fff;padding:16px}
+#err{grid-column:1/-1;color:#c92a2a;text-align:center}
+</style>
+<main id="setup">
+<section class="box"><h2>Your words</h2>
+<label for="words"><span>Type one word per line, or separate with commas. Put [ ] around a sound to highlight it, like <b>[sh]ip</b>.</span><textarea id="words" spellcheck="false">c[a]t
+b[e]d
+p[i]g
+d[o]g
+s[u]n
+[sh]ip
+[ch]in
+[th]ree
+c[a]k[e]
+b[i]k[e]
+r[ai]n
+b[oa]t</textarea></label>
+<div>Add a ready-made set:</div><div class="chips" id="packs"></div>
+<button type="button" class="ghost" id="clear">Clear the list</button>
+</section>
+<section class="box"><h2>Teams and rules</h2>
+<div class="two"><label>Team 1<input type="text" id="n0" value="Bubble Tea" maxlength="20"></label><label>Team 2<input type="text" id="n1" value="Fried Chicken" maxlength="20"></label></div>
+<div class="two">
+<label>Game type<select id="mode"><option value="read">Read the word</option><option value="spell">Listen and spell</option></select></label>
+<label>Turns for each team<input type="number" id="turns" value="8" min="1" max="50"></label>
+<label>Timer<select id="timer"><option value="0">No timer</option><option>5</option><option selected>10</option><option>15</option><option>30</option><option>60</option></select></label>
+<label>Basic points<select id="base"><option>1</option><option>5</option><option selected>10</option><option>100</option></select></label>
+<label>If it is wrong<select id="wrong"><option value="both">Oops lantern, then steal</option><option value="steal">Other team can steal</option><option value="oops">Oops lantern only</option><option value="none">Nothing happens</option></select></label>
+<label>Twists<select id="level"><option value="calm">Gentle</option><option value="normal" selected>Normal</option><option value="wild">Wild</option></select></label>
+</div>
+<label class="check"><input type="checkbox" id="neg">Scores can go below zero</label>
+<label class="check"><input type="checkbox" id="zh" checked>Show Chinese on lanterns (中文提示)</label>
+<label>Sound volume<input type="range" id="vol" min="0" max="100" value="70"></label>
+<button type="button" class="ghost" id="test">Test the sound</button>
+</section>
+<section class="box" style="grid-column:1/-1"><h2>Twist cards in the game</h2><small>Untick any card you do not want.</small><div class="cards" id="cardList"></div></section>
+<section class="box" style="grid-column:1/-1"><h2>Save or move your setup</h2><small>Export saves your words, team names and rules to a file (10 MB at most). Load that file on another computer or tablet.</small>
+<div class="row" style="display:flex;flex-wrap:wrap;gap:12px"><button type="button" id="export">⬇ Export file</button><button type="button" class="ghost" id="import">⬆ Load file</button></div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<div id="fileMsg" role="status"></div>
+<textarea id="copyBox" aria-label="Setup data to copy" readonly hidden></textarea></section>
+<div id="err" role="alert"></div>
+<button type="button" id="start">Open the market!</button>
+</main>
+
+<style>
+#game{max-width:940px;margin:8px auto;display:grid;gap:14px}
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.team{border-radius:18px;padding:10px 12px;text-align:center;background:var(--panel);border:4px solid transparent;min-width:0;--c:var(--a)}
+.team:nth-child(2){--c:var(--b)}.team.on{border-color:var(--c);box-shadow:0 0 26px var(--c)}
+.team h3{color:var(--c);font-size:1.4rem;overflow-wrap:anywhere}.pts{font:400 clamp(2.6rem,9vw,4.6rem)/1.1 var(--disp);font-variant-numeric:tabular-nums}
+.pts.bump{animation:bump .6s}@keyframes bump{40%{transform:scale(1.35);color:var(--red)}}
+.adj button{font-size:.9rem;padding:2px 12px;margin:0 3px;box-shadow:none}
+.stage{background:var(--paper);color:var(--ink);border-radius:18px;border:12px solid #b98552;box-shadow:0 8px 0 #0002;padding:16px;text-align:center;min-height:320px;display:grid;gap:12px;align-content:center;justify-items:center}
+#turn{font:400 1.5rem var(--disp)}
+#word{font:700 clamp(3.5rem,15vw,9rem)/1.2 var(--body);overflow-wrap:anywhere;max-width:100%}#word mark{background:none;color:var(--red)}
+#clock{font:400 2rem var(--disp);min-width:3ch}#clock.low{color:var(--red);animation:bump .9s infinite}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.yes{background:var(--a);color:#fff}.no{background:var(--red);color:#fff}.big{font-size:1.6rem;padding:14px 30px}
+.stage .ghost{background:#e9dfc2;color:var(--ink);border:0}
+.lanterns{display:flex;gap:clamp(10px,5vw,48px);justify-content:center}
+.lantern{width:clamp(88px,23vw,170px);padding:0;background:none;box-shadow:none;transform-origin:50% 0;animation:swing 1.8s ease-in-out infinite alternate}
+.lantern svg{display:block;width:100%;height:auto;filter:drop-shadow(0 0 10px #ffb52e99)}.lantern.oops svg{filter:drop-shadow(0 0 10px #6f8fff99)}
+.lantern:hover svg{filter:drop-shadow(0 0 22px #ffb52e) brightness(1.1)}.lantern:active{box-shadow:none}
+.lantern:nth-child(2){animation-delay:-.9s}
+@keyframes swing{from{rotate:-7deg}to{rotate:7deg}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.bar button{font-size:.95rem;padding:8px 14px}
+</style>
+<main id="game" hidden>
+<div class="scores" id="scores"></div>
+<div class="stage">
+<div id="turn"></div>
+<div id="word"></div>
+<div id="clock"></div>
+<div class="row" id="actions"></div>
+</div>
+<div class="bar">
+<button class="ghost" id="undo">Undo (U)</button><button class="ghost" id="skip">Skip word</button><button class="ghost" id="mute">Sound on</button><button class="ghost" id="full">Full screen</button><button class="ghost" id="end">End game</button><button class="ghost" id="back">Settings</button>
+</div>
+<small style="text-align:center">Keys: C correct, X wrong, H hear the word, 1–3 pick a lantern, Enter continue</small>
+</main>
+
+<style>
+#pop{position:fixed;inset:0;background:#0b0a22e6;display:grid;place-items:center;padding:16px;z-index:5;overflow:auto}
+.card{background:var(--paper);color:var(--ink);border-radius:26px;border:8px solid var(--gold);padding:24px;text-align:center;width:min(520px,100%);animation:flip .5s;display:grid;gap:10px;justify-items:center}
+.card .icon svg{display:block;width:150px;height:150px}.pic{width:1.5em;height:1.5em;vertical-align:-.4em;flex:none}.card h2{font-size:2.4rem}.card.bad{border-color:var(--red)}
+@keyframes flip{from{transform:rotateY(90deg) scale(.6)}}
+.card ul{columns:2;text-align:left;font-size:1.4rem;margin:0}
+.fx{position:fixed;top:-20px;width:10px;height:16px;z-index:9;pointer-events:none;animation:fall 2.6s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+</style>
+<style>
+#help{width:min(640px,calc(100% - 24px));max-height:90vh;border:8px solid #b98552;border-radius:20px;background:var(--paper);color:var(--ink);padding:20px}
+#help::backdrop{background:#123a}#help h2{color:#1f5f8b;margin-top:10px}#help table{border-collapse:collapse;width:100%}#help td{border-bottom:1px solid var(--line);padding:5px 6px;vertical-align:top}
+</style>
+<dialog id="help" aria-label="How to play"></dialog>
+<div id="pop" hidden><div class="card" id="card" role="dialog" aria-live="assertive"></div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const plain=w=>w.replace(/[\[\]]/g,'');
+const pretty=w=>esc(w).replace(/\[([^\]]*)\]/g,'<mark>$1</mark>');
+const PACKS={'Short vowels':'c[a]t, h[a]t, b[e]d, p[e]n, p[i]g, s[i]t, d[o]g, h[o]t, s[u]n, b[u]s','Magic e':'c[a]k[e], g[a]m[e], b[i]k[e], k[i]t[e], h[o]m[e], n[o]s[e], c[u]t[e], c[u]b[e]','Digraphs':'[sh]ip, fi[sh], [ch]in, lun[ch], [th]in, ba[th], [wh]ale, du[ck], [ph]one, ri[ng]','Blends':'[bl]ue, [cl]ap, [fl]ag, [fr]og, [gr]een, [st]op, [sn]ake, [tr]ee, mi[lk], ju[mp]','Vowel teams':'r[ai]n, pl[ay], tr[ee], l[ea]f, b[oa]t, sn[ow], m[oo]n, b[oo]k, p[ie], bl[ue]','R vowels':'c[ar], st[ar], h[er], b[ir]d, sh[ir]t, f[or]k, c[or]n, n[ur]se, t[ur]tle'};
+/* drawings, one for each card */
+const O='stroke="#231c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+const star=(x,y,r,f='#ffd23f')=>`<path d="M${x} ${y-r}l${r*.29} ${r*.62} ${r*.68} ${r*.09}-${r*.5} ${r*.47} ${r*.13} ${r*.68}-${r*.6}-${r*.33}-${r*.6} ${r*.33} ${r*.13}-${r*.68}-${r*.5}-${r*.47} ${r*.68}-${r*.09}z" fill="${f}" ${O}/>`;
+const face=(x,y)=>`<circle cx="${x-13}" cy="${y}" r="4" fill="#231c3d"/><circle cx="${x+13}" cy="${y}" r="4" fill="#231c3d"/>`;
+const ART={
+'🧧':`<rect x="24" y="10" width="52" height="80" rx="7" fill="#e5322d" ${O}/><path d="M24 17q26 30 52 0" fill="#c4201f" ${O}/><circle cx="50" cy="38" r="12" fill="#ffd23f" ${O}/><text x="50" y="76" font-size="24" text-anchor="middle" fill="#ffd23f" font-weight="bold">福</text>`,
+'✨':star(40,54,34)+star(74,28,20,'#ff8fb3')+star(76,76,13,'#7fe0ff'),
+'🚀':`<path d="M38 68q-4 20 12 28q16-8 12-28z" fill="#ff9f1c" ${O}/><path d="M32 50L16 76l20-6zM68 50l16 26-20-6z" fill="#e5322d" ${O}/><path d="M50 6q28 22 16 66H34Q22 28 50 6z" fill="#f4f8ff" ${O}/><circle cx="50" cy="38" r="10" fill="#57b8ff" ${O}/>`,
+'🥷':`<circle cx="50" cy="52" r="38" fill="#35305c" ${O}/><path d="M17 40h66v24H17z" fill="#ffd7b0" ${O}/>${face(50,52)}<path d="M84 34l12-12M85 38l13 2" ${O}/><path d="M17 32h66" stroke="#e5322d" stroke-width="7"/>`,
+'🔁':`<path d="M22 46a28 28 0 0 1 48-16M78 54a28 28 0 0 1-48 16" fill="none" stroke="#1aa985" stroke-width="12" stroke-linecap="round"/><path d="M80 16v26H54zM20 84V58h26z" fill="#1aa985" ${O}/>`,
+'🛡️':`<path d="M50 6l36 12v28q-4 34-36 48q-32-14-36-48V18z" fill="#4c8fd6" ${O}/><path d="M50 16l26 9v21q-3 25-26 37q-23-12-26-37V25z" fill="#8cc4ff"/>`+star(50,48,22),
+'🔀':`<path d="M12 30h16q10 0 22 20t24 20h6M12 70h16q10 0 22-20t24-20h6" fill="none" stroke="#8e5bd6" stroke-width="11" stroke-linecap="round"/><path d="M76 16l18 14-18 14zM76 56l18 14-18 14z" fill="#8e5bd6" ${O}/>`,
+'💣':`<path d="M18 40l34-12 32 14v34L50 90 18 74z" fill="#d9a441" ${O}/><path d="M18 40l32 14 34-12M50 54v36" fill="none" ${O}/><path d="M32 24q-10-8 0-16M52 20q-10-8 0-16M72 24q-10-8 0-16" fill="none" stroke="#6aa84f" stroke-width="5" stroke-linecap="round"/><circle cx="27" cy="62" r="4" fill="#231c3d"/><circle cx="41" cy="67" r="4" fill="#231c3d"/>`,
+'🎁':`<rect x="18" y="42" width="64" height="48" rx="5" fill="#2bb39a" ${O}/><rect x="12" y="30" width="76" height="16" rx="4" fill="#4fd1b8" ${O}/><path d="M43 30h14v60H43z" fill="#ffd23f" ${O}/><path d="M50 30q-32-4-20-20q14-6 20 20q6-26 20-20q12 16-20 20z" fill="#ffd23f" ${O}/>`,
+'🌪️':`<path d="M10 16h80L78 30H18zM22 36h60L70 50H30zM34 56h38l-10 13H40zM44 75h18l-8 19z" fill="#9db4cc" ${O}/><path d="M6 46h12M80 60h14M14 70h14" ${O}/>`,
+'💧':`<path d="M50 6q34 42 32 60a32 30 0 0 1-64 0Q16 48 50 6z" fill="#57b8ff" ${O}/>${face(50,60)}<path d="M38 80q12-12 24 0" fill="none" ${O}/>`,
+'😅':`<circle cx="50" cy="52" r="40" fill="#ffd23f" ${O}/><path d="M30 44q7-9 14 0M56 44q7-9 14 0" fill="none" ${O}/><path d="M30 62h40q-4 20-20 20t-20-20z" fill="#fff" ${O}/><path d="M82 10q14 18 0 24q-14-6 0-24z" fill="#57b8ff" ${O}/>`,
+'🍀':`<path d="M50 52q4 30 20 40" fill="none" stroke="#23823f" stroke-width="7" stroke-linecap="round"/>`+[0,90,180,270].map(r=>`<path d="M50 50C22 40 22 10 40 12q10 1 10 12q0-11 10-12c18-2 18 28-10 38z" fill="#3fbf5f" transform="rotate(${r} 50 50)" ${O}/>`).join(''),
+'📣':`<path d="M14 40h18l38-24v68L32 60H14z" fill="#ff6f9f" ${O}/><path d="M24 60l8 28h14l-7-27" fill="#c2255c" ${O}/><path d="M80 34q14 16 0 32M88 24q24 26 0 52" fill="none" ${O}/>`,
+'🏆':`<path d="M26 20H10q0 28 24 30M74 20h16q0 28-24 30" fill="none" stroke="#e0a100" stroke-width="8"/><path d="M24 10h52v24q-2 30-26 32q-24-2-26-32z" fill="#ffd23f" ${O}/><path d="M43 65h14v14H43z" fill="#e0a100" ${O}/><rect x="28" y="78" width="44" height="14" rx="4" fill="#a9754a" ${O}/>`+star(50,34,16,'#fff3b0'),
+'🥁':`<path d="M14 44v30q36 24 72 0V44" fill="#e5322d" ${O}/><path d="M24 54l12 30 14-26 14 26 12-30" fill="none" stroke="#ffd23f" stroke-width="4"/><ellipse cx="50" cy="44" rx="36" ry="14" fill="#fff3d6" ${O}/><path d="M16 8l30 32M84 8L54 40" stroke="#a9754a" stroke-width="7" stroke-linecap="round"/>`,
+'🙈':`<circle cx="50" cy="52" r="38" fill="#a9754a" ${O}/><ellipse cx="50" cy="62" rx="28" ry="22" fill="#ffd7b0"/><g fill="#8d5f38" ${O}><rect x="20" y="36" width="28" height="19" rx="9" transform="rotate(18 34 45)"/><rect x="52" y="36" width="28" height="19" rx="9" transform="rotate(-18 66 45)"/></g><path d="M34 40l10 3M34 47l10 3M66 40l-10 3M66 47l-10 3" stroke="#231c3d" stroke-width="2"/><path d="M38 70q12 9 24 0" fill="none" ${O}/>`,
+'💪':star(50,52,46)+face(50,50)+`<path d="M36 62q14 14 28 0" fill="none" ${O}/>`};
+const pic=(e,cls='pic')=>ART[e]?`<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${ART[e]}</svg>`:e;
+function lantern(n,oops){const g='lg'+n,c=oops?['#b9a4ff','#6247c4','#34226f']:['#ff8a5c','#e5322d','#98121a'];
+return `<svg viewBox="0 0 120 190" aria-hidden="true"><defs><radialGradient id="${g}" cx=".42" cy=".42" r=".65"><stop offset="0" stop-color="${c[0]}"/><stop offset=".55" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></radialGradient></defs>
+<path d="M60 0v22" stroke="#7a5200" stroke-width="3"/><ellipse cx="60" cy="84" rx="56" ry="54" fill="url(#${g})"/>
+<g fill="none" stroke="#ffd98a" stroke-opacity=".55" stroke-width="2"><ellipse cx="60" cy="84" rx="38" ry="54"/><ellipse cx="60" cy="84" rx="19" ry="54"/><path d="M60 30v108"/></g>
+<g fill="#ffc83d" stroke="#8a5a00" stroke-width="2"><rect x="34" y="20" width="52" height="15" rx="4"/><rect x="34" y="133" width="52" height="15" rx="4"/></g>
+<circle cx="60" cy="152" r="6" fill="#ffc83d"/><path d="M52 156h16l5 32-7-5-6 6-6-6-7 5z" fill="${oops?'#8e6cff':'#e5322d'}"/><path d="M57 160l-3 22M63 160l3 22" stroke="#ffd98a"/>
+<circle cx="60" cy="84" r="26" fill="#fff6d8" stroke="#ffc83d" stroke-width="4"/><text x="60" y="97" text-anchor="middle" font-family="'Lilita One',sans-serif" font-size="38" fill="${c[2]}">${n}</text></svg>`}
+/* key, icon, name, Chinese, good?, weights gentle/normal/wild, deck */
+const CARDS=[
+['points','🧧','Red envelope','紅包',1,[40,28,14],'win'],
+['double','✨','Double points','雙倍',1,[20,14,11],'win'],
+['triple','🚀','Triple rocket','三倍',1,[4,6,10],'win'],
+['steal','🥷','Sneaky steal','偷分',1,[5,9,11],'win'],
+['extra','🔁','Go again','再一次',1,[10,7,7],'win'],
+['shield','🛡️','Lucky shield','護盾',1,[10,7,6],'win'],
+['swap','🔀','Swap scores','交換分數',0,[2,7,13],'both'],
+['bomb','💣','Stinky tofu bomb','臭豆腐炸彈',0,[3,8,11],'win'],
+['gift','🎁','Give points away','送分',0,[3,6,7],'win'],
+['half','🌪️','Typhoon: lose half','颱風：分數減半',0,[0,3,8],'both'],
+['minus','💧','Lose points','扣分',0,[25,35,35],'oops'],
+['safe','😅','Phew! No change','沒事',1,[40,25,15],'oops'],
+['save','🍀','Lucky save','幸運得分',1,[20,12,10],'oops'],
+['rival','📣','Other team scores','對方得分',0,[10,18,22],'oops']];
+CARDS.forEach(c=>{$('cardList').insertAdjacentHTML('beforeend',`<label class="check"><input type="checkbox" id="k_${c[0]}" checked>${pic(c[1])} ${c[2]}</label>`)});
+Object.keys(PACKS).forEach(k=>{const b=document.createElement('button');b.type='button';b.className='ghost';b.textContent='+ '+k;b.onclick=()=>{const t=$('words');t.value=(t.value.trim()?t.value.trim()+'\n':'')+PACKS[k].split(', ').join('\n');save()};$('packs').append(b)});
+$('clear').onclick=()=>{$('words').value='';save();$('words').focus()};
+
+const FIELDS=['words','n0','n1','mode','turns','timer','base','wrong','level','neg','zh','vol',...CARDS.map(c=>'k_'+c[0])];
+function save(){const d={};FIELDS.forEach(i=>{const e=$(i);d[i]=e.type==='checkbox'?e.checked:e.value});try{localStorage.setItem('pnm',JSON.stringify(d))}catch{}}
+try{const d=JSON.parse(localStorage.getItem('pnm')||'{}');FIELDS.forEach(i=>{if(i in d){const e=$(i);e.type==='checkbox'?e.checked=d[i]:e.value=d[i]}})}catch{}
+$('setup').addEventListener('input',save);
+
+/* export and load */
+const LIMIT=10*1024*1024,say=m=>$('fileMsg').textContent=m;
+const downloads=window.claude?.use?window.claude.use('downloads').catch(()=>null):Promise.resolve(null);
+function setupData(){const d={};FIELDS.forEach(i=>{const e=$(i);d[i]=e.type==='checkbox'?e.checked:e.value});return JSON.stringify({app:'phonics-night-market',version:1,settings:d},null,1)}
+$('export').onclick=async()=>{const text=setupData();$('copyBox').hidden=true;
+if(new Blob([text]).size>LIMIT)return say('This setup is over 10 MB. Shorten the word list and try again.');
+const dl=await downloads;
+if(dl){try{await dl.save({filename:'phonics-setup.json',data:text});say('Saved as phonics-setup.json.')}catch{say('The file was not saved. Press Export file to try again.')}return}
+if(!window.claude){const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));l.download='phonics-setup.json';document.body.append(l);l.click();l.remove();return say('Saved as phonics-setup.json. Check your Downloads folder.')}
+$('copyBox').value=text;$('copyBox').hidden=false;$('copyBox').select();say('Saving a file is not available here. Copy this text into a file named phonics-setup.json.')};
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async()=>{const f=$('file').files[0];$('file').value='';if(!f)return;
+if(f.size>LIMIT)return say('That file is over 10 MB, so it was not loaded.');
+try{const j=JSON.parse(await f.text());if(j.app!=='phonics-night-market'||typeof j.settings?.words!=='string')throw 0;
+FIELDS.forEach(i=>{if(!(i in j.settings))return;const e=$(i),v=j.settings[i];
+if(e.type==='checkbox')e.checked=v===true;else{const old=e.value;e.value=String(v);if(e.tagName==='SELECT'&&!e.value)e.value=old}});
+save();$('copyBox').hidden=true;say(`Loaded ${f.name}. Your words and rules are ready.`)}catch{say('That is not a setup file from this game. Choose a file made with Export file.')}};
+
+/* sound, all made in the browser */
+let ac,muted=false,bus,hiss;
+function audio(){if(muted)return false;try{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();
+const comp=ac.createDynamicsCompressor(),master=ac.createGain(),rev=ac.createConvolver(),wet=ac.createGain(),ir=ac.createBuffer(2,ac.sampleRate*1.4,ac.sampleRate);
+for(let c=0;c<2;c++){const x=ir.getChannelData(c);for(let i=0;i<x.length;i++)x[i]=(Math.random()*2-1)*(1-i/x.length)**3}
+rev.buffer=ir;wet.gain.value=.25;bus=ac.createGain();bus.connect(comp);bus.connect(rev).connect(wet).connect(comp);comp.connect(master).connect(ac.destination);bus.master=master;
+hiss=ac.createBuffer(1,ac.sampleRate*3,ac.sampleRate);const h=hiss.getChannelData(0);for(let i=0;i<h.length;i++)h[i]=Math.random()*2-1}
+ac.resume();bus.master.gain.value=$('vol').value/100;return true}catch{return false}}
+/* loudness envelope: quick attack, natural fade */
+function env(s,d,v,att=.005){const g=ac.createGain();g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(v,s+att);g.gain.exponentialRampToValueAtTime(.0001,s+d);g.connect(bus);return g}
+function tone(f,t=0,d=.2,type='sine',v=.3,to,att){if(!audio())return;const s=ac.currentTime+t,o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(f,s);if(to)o.frequency.exponentialRampToValueAtTime(to,s+d);o.connect(env(s,d,v,att));o.start(s);o.stop(s+d)}
+function noise(t,d,v,type='lowpass',f=1000,to,q=1,att){if(!audio())return;const s=ac.currentTime+t,n=ac.createBufferSource(),fl=ac.createBiquadFilter();n.buffer=hiss;fl.type=type;fl.Q.value=q;fl.frequency.setValueAtTime(f,s);if(to)fl.frequency.exponentialRampToValueAtTime(to,s+d);n.connect(fl).connect(env(s,d,v,att));n.start(s,Math.random());n.stop(s+d)}
+const bell=(f,t=0,d=1.2,v=.25)=>[[1,1],[2.76,.45],[5.4,.2],[8.9,.08]].forEach(([m,l])=>tone(f*m,t,d/Math.sqrt(m),'sine',v*l));
+function brass(f,t,d,v=.22,to){if(!audio())return;const s=ac.currentTime+t,fl=ac.createBiquadFilter(),lfo=ac.createOscillator(),depth=ac.createGain();fl.type='lowpass';fl.frequency.setValueAtTime(f*1.5,s);fl.frequency.linearRampToValueAtTime(f*6,s+.08);fl.frequency.linearRampToValueAtTime(f*2,s+d);fl.connect(env(s,d,v,.04));lfo.frequency.value=5.5;depth.gain.value=f*.012;lfo.connect(depth);lfo.start(s);lfo.stop(s+d);
+[-7,7].forEach(c=>{const o=ac.createOscillator();o.type='sawtooth';o.detune.value=c;o.frequency.setValueAtTime(f,s);if(to)o.frequency.exponentialRampToValueAtTime(to,s+d);depth.connect(o.frequency);o.connect(fl);o.start(s);o.stop(s+d)})}
+function applause(t=0,d=1.6,n=110){for(let i=0;i<n;i++){const x=Math.random();noise(t+x*d,.05+Math.random()*.04,(.1+Math.random()*.16)*Math.sin(Math.PI*(.12+x*.85)),'bandpass',900+Math.random()*1800,0,.9)}}
+const coins=(t=0,n=10)=>{for(let i=0;i<n;i++)bell(2100+Math.random()*1400,t+i*.055+Math.random()*.03,.35,.11)};
+const cymbal=(t,v=.35)=>noise(t,1.4,v,'highpass',5000);
+const fanfare=(a,t=0,step=.14)=>a.forEach((f,i)=>brass(f,t+i*step,i===a.length-1?.8:step*1.4));
+const whoosh=(t,d,a,b,v=.5)=>noise(t,d,v,'bandpass',a,b,3,d*.5);
+const SFX={
+correct:()=>{bell(1047,0,1);bell(1319,.13,1.3);applause(.2,1.3,80)},
+wrong:()=>{brass(233,0,.35);brass(196,.38,.75,.22,175)},
+points:()=>{coins(0,9);bell(1568,.55,1)},
+double:()=>{coins(0,10);coins(.55,10);applause(.5,1.4,70)},
+triple:()=>{whoosh(0,.9,200,6000,.7);fanfare([523,659,784,1047],.75);cymbal(1.2);applause(1.2,2,150)},
+steal:()=>{[0,.16,.32].forEach(t=>noise(t,.05,.3,'bandpass',2500,0,4));whoosh(.45,.35,500,4000);coins(.75,6)},
+extra:()=>{[784,988,784,1175].forEach((f,i)=>bell(f,i*.13,.6))},
+shield:()=>{whoosh(0,.4,800,7000,.3);[1568,2093,2637,3136].forEach((f,i)=>bell(f,.25+i*.08,1.6,.16))},
+swap:()=>{whoosh(0,.6,300,3500,.8);whoosh(.55,.7,3500,300,.8);bell(880,1.2,.8)},
+bomb:()=>{tone(1800,0,.7,'sine',.2,250);noise(.68,1.8,1,'lowpass',3000,60);tone(120,.68,1.2,'sine',.8,30);noise(.68,.15,.7,'highpass',1500)},
+gift:()=>{[880,698,523].forEach((f,i)=>bell(f,i*.2,1))},
+half:()=>{whoosh(0,1.2,250,1100,.9);whoosh(.9,1.3,1100,200,.9);noise(.3,1.8,.6,'lowpass',180,0,1,.5)},
+minus:()=>{[294,277,262].forEach((f,i)=>brass(f,i*.36,.32));brass(247,1.08,1,.24,220)},
+safe:()=>{whoosh(0,.5,1500,400,.35);tone(440,.2,.5,'sine',.25,660,.1)},
+save:()=>{[1047,1319,1568,2093].forEach((f,i)=>bell(f,i*.1,.9,.18));applause(.3,1,50)},
+rival:()=>{brass(392,0,.18);brass(523,.2,.6);applause(.3,1,45)},
+drum:()=>{for(let t=0,g=.075;t<.8;t+=g,g=Math.max(.03,g*.93)){noise(t,.07,.12+t*.3,'highpass',1800);tone(190,t,.06,'triangle',.08+t*.15,120)}cymbal(.82,.25)},
+tick:()=>{tone(1100,0,.05,'sine',.3,700);noise(0,.02,.2,'bandpass',2500,0,5)},
+time:()=>{for(let i=0;i<14;i++)bell(i%2?1245:1175,i*.07,.25,.22)},
+win:()=>{fanfare([523,523,523,659],0,.16);fanfare([587,659,784,1047],.75,.18);cymbal(1.3,.5);applause(1,3.2,260)}};
+$('test').onclick=()=>SFX.correct();
+
+let S=null,hist=[],ticker,left=0,cfg;
+const readCfg=()=>({mode:$('mode').value,turns:Math.max(1,Math.min(50,+$('turns').value||8)),timer:+$('timer').value,base:+$('base').value,wrong:$('wrong').value,level:{calm:0,normal:1,wild:2}[$('level').value],neg:$('neg').checked,zh:$('zh').checked,names:[$('n0').value.trim()||'Team 1',$('n1').value.trim()||'Team 2'],words:$('words').value.split(/[\n,，、]+/).map(w=>w.trim()).filter(w=>plain(w)),off:CARDS.filter(c=>!$('k_'+c[0]).checked).map(c=>c[0])});
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function draw(){if(!S.deck.length)S.deck=shuffle([...cfg.words]);if(S.deck.length>1&&S.deck.at(-1)===S.word)S.deck.unshift(S.deck.pop());S.word=S.deck.pop();S.shown=cfg.mode==='read'}
+
+$('start').onclick=()=>{cfg=readCfg();if(!cfg.words.length){$('err').textContent='Add at least one word to start.';return}$('err').textContent='';save();
+S={score:[0,0],shield:[false,false],used:[0,0],cur:0,bonus:false,extra:false,deck:[],word:'',phase:'ready',missed:[],card:null};hist=[];draw();
+$('setup').hidden=true;$('game').hidden=false;SFX.save();render();startTimer();scrollTo(0,0)};
+
+function startTimer(){clearInterval(ticker);left=cfg.timer;clock();if(!left||!['ready','steal'].includes(S.phase))return;ticker=setInterval(()=>{left--;clock();if(left<=0){clearInterval(ticker);SFX.time()}else if(left<=3)SFX.tick()},1000)}
+function clock(){const c=$('clock'),on=cfg.timer&&['ready','steal'].includes(S.phase);c.textContent=on?(left>0?'⏱ '+left:"Time's up!"):'';c.className=on&&left<=3&&left>0?'low':''}
+const snap=()=>hist.push(JSON.stringify(S));
+function btn(label,cls,fn){const b=document.createElement('button');b.type='button';b.className=cls;b.innerHTML=label;b.onclick=fn;return b}
+
+function render(bumped=[]){
+$('scores').innerHTML=cfg.names.map((n,i)=>`<div class="team ${S.cur===i&&S.phase!=='steal'||S.phase==='steal'&&S.cur!==i?'on':''}"><h3>${esc(n)} ${S.shield[i]?pic('🛡️'):''}</h3><div class="pts ${bumped.includes(i)?'bump':''}">${S.score[i]}</div><div>Turns left: ${Math.max(0,cfg.turns-S.used[i])}</div><div class="adj"><button class="ghost" data-a="${i},-1" aria-label="Take away 1 point">−1</button><button class="ghost" data-a="${i},1" aria-label="Add 1 point">+1</button></div></div>`).join('');
+const who=S.phase==='steal'?1-S.cur:S.cur,name=cfg.names[who];
+$('turn').textContent=S.phase==='steal'?`Steal chance! ${name}, your try!`:S.phase==='pick'?`${name}, pick a lantern!`:S.bonus?`${name} goes again!`:`${name}, ${cfg.mode==='read'?'read this word':'listen and spell'}!`;
+$('word').innerHTML=S.phase==='pick'?'':S.shown?pretty(S.word):'❓❓❓';
+const a=$('actions');a.innerHTML='';
+if(S.phase==='pick'){const d=document.createElement('div');d.className='lanterns';[1,2,3].forEach(n=>d.append(btn(lantern(n,S.deckType==='oops'),'lantern '+(S.deckType==='oops'?'oops':''),()=>pick())));a.append(d)}
+else if(S.phase!=='card'&&S.phase!=='over'){
+a.append(btn('🔊 Hear it','ghost',speak));
+if(!S.shown)a.append(btn('Show the word','big',()=>{S.shown=true;render()}));
+a.append(btn('✔ Correct','yes big',()=>judge(true)),btn('✘ Not yet','no big',()=>judge(false)))}
+clock()}
+$('scores').onclick=e=>{const d=e.target.dataset.a;if(!d)return;const[i,v]=d.split(',').map(Number);snap();add(i,v);render([i])};
+function speak(){try{const u=new SpeechSynthesisUtterance(plain(S.word));u.lang='en-US';u.rate=.75;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}}
+function add(i,v){S.score[i]+=v;if(!cfg.neg&&S.score[i]<0)S.score[i]=0}
+
+function judge(ok){if(!['ready','steal'].includes(S.phase))return;snap();clearInterval(ticker);S.shown=true;
+if(S.phase==='steal'){const o=1-S.cur;if(ok){add(o,cfg.base);SFX.steal();show('🥷','Stolen!','偷分成功',`${cfg.names[o]} gets +${cfg.base}.`,false,[o])}else{SFX.wrong();show('🙈','No steal','沒偷到',`The word was “${plain(S.word)}”. Say it together!`,true)}return}
+if(ok){SFX.correct();S.phase='pick';S.deckType='win';render();return}
+SFX.wrong();if(!S.missed.includes(S.word))S.missed.push(S.word);
+if(cfg.wrong==='both'||cfg.wrong==='oops'){S.phase='pick';S.deckType='oops';render()}
+else if(cfg.wrong==='steal'){S.phase='steal';render();startTimer()}
+else show('💪','Nice try!','再接再厲',`Listen and repeat: “${plain(S.word)}”.`,true)}
+
+let picking=false;
+function pick(){if(picking||S.phase!=='pick')return;picking=true;SFX.drum();setTimeout(()=>{picking=false;if(S.phase!=='pick')return;reveal()},850)}
+function reveal(){const type=S.deckType;
+let pool=CARDS.filter(c=>(c[6]===type||c[6]==='both')&&!cfg.off.includes(c[0])&&c[5][cfg.level]>0);
+if(!pool.length)pool=[CARDS.find(c=>c[0]===(type==='win'?'points':'safe'))];
+let r=Math.random()*pool.reduce((s,c)=>s+c[5][cfg.level],0),c=pool[0];for(const x of pool){r-=x[5][cfg.level];if(r<0){c=x;break}}
+const[k,icon,title,zh,good]=c,t=S.cur,o=1-t,B=cfg.base,N=cfg.names,before=[...S.score];let msg='';
+const hurt=i=>{if(S.shield[i]){S.shield[i]=false;msg=`🛡️ ${N[i]}'s shield blocks it!`;return false}return true};
+const take=(i,v)=>{const had=S.score[i];add(i,-v);return had-S.score[i]};
+if(k==='points'){add(t,B);msg=`${N[t]} gets +${B}.`}
+if(k==='double'){add(t,B*2);msg=`${N[t]} gets +${B*2}!`}
+if(k==='triple'){add(t,B*3);msg=`${N[t]} gets +${B*3}!!`}
+if(k==='steal'){add(t,B);msg=`${N[t]} gets +${B}.`;if(hurt(o)){const got=take(o,B);add(t,got);msg+=` Then takes ${got} from ${N[o]}.`}}
+if(k==='extra'){add(t,B);S.extra=true;msg=`+${B}, and ${N[t]} plays again!`}
+if(k==='shield'){add(t,B);S.shield[t]=true;msg=`+${B}, plus a shield against the next bad card.`}
+if(k==='swap'){if(type==='win')add(t,B);const loser=S.score[0]===S.score[1]?-1:S.score[0]>S.score[1]?0:1;if(loser<0)msg='The scores are equal, so nothing changes.';else if(hurt(loser)){S.score.reverse();msg='The two teams trade scores!'}if(type==='win')msg=`+${B} first. `+msg}
+if(k==='bomb'){if(hurt(t)){take(t,B);msg=`Eww! ${N[t]} loses ${B}.`}}
+if(k==='gift'){add(o,B);msg=`So kind! ${N[o]} gets +${B}.`}
+if(k==='half'){if(hurt(t)){take(t,Math.ceil(Math.max(0,S.score[t])/2));msg=`Whoosh! ${N[t]} loses half its points.`}}
+if(k==='minus'){if(hurt(t)){take(t,Math.ceil(B/2));msg=`${N[t]} loses ${Math.ceil(B/2)}.`}}
+if(k==='safe')msg='Your score stays the same.';
+if(k==='save'){add(t,Math.ceil(B/2));msg=`Lucky! ${N[t]} still gets +${Math.ceil(B/2)}.`}
+if(k==='rival'){add(o,B);msg=`${N[o]} gets +${B}.`}
+SFX[k]();if(good&&type==='win')confetti(30);
+show(icon,title,zh,msg,!good,[0,1].filter(i=>before[i]!==S.score[i]))}
+
+function show(icon,title,zh,msg,bad,bumped){S.phase='card';S.card={icon,title,zh,msg,bad,deck:S.deckType};render(bumped);openCard()}
+function openCard(){const c=S.card;$('card').className='card'+(c.bad?' bad':'');$('card').innerHTML=`<div class="icon">${pic(c.icon,'')}</div><h2>${esc(c.title)}</h2>${cfg.zh?`<div>${c.zh}</div>`:''}<p style="font-size:1.35rem;margin:0">${esc(c.msg)}</p>`;
+const b=btn('Continue','big',next),u=btn('Undo','ghost',undo);u.style.cssText='background:#e9dfc2;color:var(--ink);border:0;font-size:.9rem';$('card').append(b,u);$('pop').hidden=false;b.focus()}
+function next(){if(S.phase!=='card')return;snap();$('pop').hidden=true;
+if(S.deckType==='oops'&&cfg.wrong==='both'){S.deckType='';S.phase='steal';render();startTimer();return}
+if(!S.bonus)S.used[S.cur]++;
+S.bonus=S.extra;S.extra=false;S.deckType='';
+if(!S.bonus){if(S.used[0]>=cfg.turns&&S.used[1]>=cfg.turns)return finish();if(S.used[1-S.cur]<cfg.turns)S.cur=1-S.cur}
+S.phase='ready';draw();render();startTimer()}
+let ending=0;
+function announce(){if(muted)return;const[x,y]=S.score,n=cfg.names;try{const u=new SpeechSynthesisUtterance(`The final score is: ${n[0]}, ${x}. ${n[1]}, ${y}. ${x===y?"It's a tie!":n[x>y?0:1]+' wins! Congratulations!'}`);u.lang='en-US';u.rate=.85;u.volume=$('vol').value/100;speechSynthesis.cancel();speechSynthesis.speak(u)}catch{}}
+function finish(){S.phase='over';clearInterval(ticker);render();const id=++ending,game=S;
+$('card').className='card';$('card').innerHTML='<div class="icon">'+pic('🥁','')+'</div><h2>And the final score is…</h2>';$('pop').hidden=false;SFX.drum();
+setTimeout(()=>{if(id!==ending||S!==game||S.phase!=='over'||$('game').hidden)return;openEnd();SFX.win();confetti(140);setTimeout(()=>{if(id===ending&&S===game&&!$('pop').hidden)announce()},2200)},1600)}
+function openEnd(){const[x,y]=S.score,w=x===y?"It's a tie!":cfg.names[x>y?0:1]+' wins!';$('turn').textContent=w;$('word').innerHTML=pic('🏆');
+$('card').className='card';$('card').innerHTML=`<div class="icon">${pic('🏆','')}</div><div style="font-size:1.3rem">Final score 最後分數</div><div style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap">${[0,1].map(i=>`<div style="color:var(--${i?'b':'a'})"><div style="font:400 4.5rem/1.1 var(--disp)">${S.score[i]}</div><div style="font-size:1.3rem">${esc(cfg.names[i])}</div></div>`).join('')}</div><h2>${esc(w)}</h2>`+(S.missed.length?`<p style="margin:0">Let's practise these together:</p><ul>${S.missed.map(m=>'<li>'+pretty(m).replace(/<mark>/g,'<b style="color:#c92a2a">').replace(/<\/mark>/g,'</b>')+'</li>').join('')}</ul>`:'<p>Every word was read correctly. Amazing!</p>');
+$('card').append(btn('🔊 Announce again','',announce),btn('Play again','big',()=>{$('pop').hidden=true;$('start').click()}),btn('Change words or rules','',toSetup));$('pop').hidden=false}
+function toSetup(){clearInterval(ticker);$('pop').hidden=true;$('game').hidden=true;$('setup').hidden=false}
+function undo(){if(!hist.length||picking)return;S=JSON.parse(hist.pop());$('pop').hidden=true;render();if(S.phase==='card')openCard();else startTimer()}
+function confetti(n){const c=['#ffc83d','#ef4438','#22c7a5','#ff6f9f','#fff'];for(let i=0;i<n;i++){const e=document.createElement('i');e.className='fx';e.style.cssText=`left:${Math.random()*100}vw;background:${c[i%5]};animation-delay:${Math.random()*.7}s`;document.body.append(e);setTimeout(()=>e.remove(),3600)}}
+
+function openHelp(){const B=+$('base').value,H=Math.ceil(B/2);
+const row=a=>'<table>'+a.map(r=>`<tr><td>${r[0].replace(/^\S+/,e=>pic(e))}</td><td>${r[1]}</td></tr>`).join('')+'</table>';
+$('help').innerHTML=`<h2>How to play 遊戲玩法</h2><ol><li>Make two teams. 分成兩隊</li><li>One student reads the word aloud. 唸出單字</li><li>The teacher presses <b>Correct</b> or <b>Not yet</b>.</li><li>Pick a lantern: 1, 2 or 3. 選燈籠</li><li>Take turns. The team with more points wins! 分數高的隊伍獲勝</li></ol>
+<p>In <b>Listen and spell</b>, press Hear it, the team writes the word, then press Show the word to check.</p>
+<h2>Read correctly ✔</h2>`+row([['🧧 Red envelope','+'+B],['✨ Double points','+'+B*2],['🚀 Triple rocket','+'+B*3],['🥷 Sneaky steal',`+${B}, and take ${B} from the other team`],['🔁 Go again',`+${B}, and play one more turn`],['🛡️ Lucky shield',`+${B}, and block the next bad card`],['🔀 Swap scores',`+${B}, then the teams trade scores`],['💣 Stinky tofu bomb','−'+B],['🎁 Give points away',`Other team gets +${B}`],['🌪️ Typhoon','Lose half your points (not in Gentle)']])+
+`<h2>Not read correctly ✘</h2>`+row([['💧 Lose points','−'+H],['😅 Phew!','No change'],['🍀 Lucky save','+'+H],['📣 Other team scores',`Other team gets +${B}`],['🔀 Swap scores','Teams trade scores'],['🌪️ Typhoon','Lose half your points (not in Gentle)'],['🥷 Steal chance',`Other team reads the same word for +${B}`]])+
+`<p><small>“If it is wrong” in the rules decides whether you get an oops lantern, a steal chance, both or neither. The shield blocks a card that would cost its team points.</small></p><button type="button" id="helpX">Got it!</button>`;
+clearInterval(ticker);$('help').showModal();$('help').scrollTop=0;$('helpX').onclick=()=>$('help').close()}
+$('howBtn').onclick=openHelp;
+$('help').addEventListener('close',()=>{if(S&&!$('game').hidden)startTimer()});
+$('undo').onclick=undo;
+$('skip').onclick=()=>{if(S.phase!=='ready')return;snap();draw();render();startTimer()};
+$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'Sound off':'Sound on'};
+$('full').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch{}};
+$('end').onclick=()=>{if(S.phase==='over')return openEnd();snap();$('pop').hidden=true;finish()};
+$('back').onclick=toSetup;
+addEventListener('keydown',e=>{if($('game').hidden||$('help').open||e.ctrlKey||e.metaKey||e.repeat)return;const k=e.key.toLowerCase();
+if(k==='c')judge(true);else if(k==='x')judge(false);else if(k==='h'&&['ready','steal'].includes(S.phase))speak();else if(k==='u')undo();else if('123'.includes(k)&&S.phase==='pick')pick();else if(k==='enter'&&S.phase==='card'&&e.target.tagName!=='BUTTON')next()});
+
+window.claude?.hot?.snapshot(()=>({S,cfg,hist:hist.slice(-20),playing:!$('game').hidden}));
+function boot(d){if(!d?.playing||!d.S)return;({S,cfg,hist}=d);$('setup').hidden=true;$('game').hidden=false;render();if(S.phase==='card')openCard();else if(S.phase==='over')openEnd();else startTimer()}
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+</script>
+</body>
+</html>
